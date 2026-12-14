@@ -5,7 +5,6 @@
 Llevo más de 3 años en el sector financiero monitoreando alertas transaccionales y previniendo fraude. Combino esa experiencia con el desarrollo de software para construir herramientas que automatizan procesos y reducen el trabajo manual.
 
 - 🎓 Estudiante de Ingeniería de Software — Politécnico Grancolombiano
-- 🏢 Fundador de **The Nexus Dev** ([@Nexusdev959](https://github.com/Nexusdev959)), desarrollo de software a la medida
 - 📍 Medellín, Colombia
 
 ## 🛠️ Tecnologías
@@ -26,7 +25,7 @@ Llevo más de 3 años en el sector financiero monitoreando alertas transaccional
 | Sentinel *(privado)* | Automatiza la gestión de alertas de fraude bancario | React · TypeScript · Laravel |
 | [sandravela.co](https://github.com/pipe7mir/svela) | Sitio profesional y panel de administración para una psicóloga clínica | TypeScript |
 | [OASIS Ecosystem](https://github.com/pipe7mir/IgEcosystem) | Plataforma todo en uno para iglesias, instalable como app (PWA) | JavaScript |
-| [Esperanza Laguna](https://github.com/Nexusdev959/Esperanza_Laguna_CasadeModas) | E-commerce de modas con gestión de pedidos | TypeScript |
+| [Elag](https://github.com/pipe7mir/Elag_pryect) | Sistema de gestión de pedidos para una tienda de modas | JavaScript |
 
 ## 📫 Contacto
 
